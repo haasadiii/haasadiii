@@ -25,9 +25,11 @@ My background includes financial planning, business analysis and technology-driv
 | Project | Focus | Scale |
 |---|---|---|
 | [RegTech](https://github.com/haasadiii/RegTech) | Digital Risk, Security & Compliance | DORA, GDPR, EU AI Act, ISO 27001 |
-| FundAudit | Investment Fund Valuation & NAV Testing | €334.6M reported NAV |
-| AuditFlow | Financial Audit & Internal Control Analytics | 131,464 financial records; £563.6M net expenditure |
-| FinSight | Financial Statement Intelligence & XBRL | 27,003 SEC XBRL observations |
+| [FundAudit](https://github.com/haasadiii/FundAudit) | Investment Fund Valuation & NAV Testing | €334.6M reported NAV |
+| [AuditFlow](https://github.com/haasadiii/AuditFlow) | Financial Audit & Internal Control Analytics | 131,464 financial records; £563.6M net expenditure |
+| [FinSight](https://github.com/haasadiii/FinSight) | Financial Statement Intelligence & XBRL | 27,003 SEC XBRL observations |
+
+These independent, AI-assisted portfolio projects explore the practical application of technology to finance, audit and regulatory challenges. They do not constitute professional audit or compliance opinions.
 
 These independent, AI-assisted portfolio projects explore the practical application of technology to finance, audit and regulatory challenges. They do not constitute professional audit or compliance opinions.
 
